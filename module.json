@@ -1,0 +1,26 @@
+{
+  "id": "dc20-frozen-heart-monsters",
+  "title": "DC20 Frozen Heart Monsters",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "Monters",
+      "label": "DC20 Frozen Heart Monsters",
+      "path": "packs/Monters",
+      "type": "Actor",
+      "system": "dc20rpg",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "description": ""
+}
